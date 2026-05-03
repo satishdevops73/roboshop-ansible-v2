@@ -1,0 +1,5 @@
+- name: Setup MySQL component
+  hosts: all
+  become: yes
+  roles:
+    - mysql
